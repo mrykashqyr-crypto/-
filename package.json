@@ -1,12 +1,11 @@
 {
-  "name": "tariq-bot",
+  "name": "fast-bot",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {
-    "start": "node index.js"
-  },
+  "scripts": { "start": "node index.js" },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.6.0",
+    "@whiskeysockets/baileys": "^6.7.0",
+    "@google/generative-ai": "^0.21.0",
     "pino": "^8.0.0"
   }
 }
